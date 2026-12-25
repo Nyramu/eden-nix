@@ -7,7 +7,7 @@
 
       icon = pkgs.fetchurl {
         url = "https://git.eden-emu.dev/eden-emu/eden/raw/branch/master/dist/eden.icon/Assets/dev.eden_emu.eden.svg";
-        hash = "sha256-XrRaJfrcYvw10SO0/hlGKw5///7X3T8Ukg5UMrOFl2k=";
+        hash = "sha256-82aNVvOP3H1lv5T07SocgrhqdY80fMGkZ/rJt2CbFnA=";
       };
 
       desktopItem = pkgs.makeDesktopItem {
